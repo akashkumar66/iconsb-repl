@@ -36,19 +36,19 @@ export default function CTASection() {
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-12 w-full sm:w-auto">
             <a
               href="#demo"
-              className="btn-primary flex items-center gap-2 text-base px-8 py-4"
+              className="btn-primary flex items-center justify-center gap-2 text-sm md:text-base px-6 py-3.5 md:px-8 md:py-4 w-full sm:w-auto"
             >
               <Calendar className="w-5 h-5" />
               Book Free Demo Class
             </a>
             <a
               href="tel:+919876543210"
-              className="flex items-center gap-2 text-[#F7F9FC]/70 hover:text-white font-medium text-base transition-colors border border-white/15 hover:border-white/30 rounded-full px-6 py-4"
+              className="flex items-center justify-center gap-2 text-[#F7F9FC]/70 hover:text-white font-medium text-sm md:text-base transition-colors border border-white/15 hover:border-white/30 rounded-full px-6 py-3.5 md:py-4 w-full sm:w-auto"
             >
-              <Phone className="w-5 h-5 text-[#F5B800]" />
+              <Phone className="w-4 h-4 md:w-5 md:h-5 text-[#F5B800]" />
               Call Us: +91 98765 43210
             </a>
           </div>

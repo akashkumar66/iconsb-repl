@@ -134,7 +134,7 @@ export default function Footer() {
             © {new Date().getFullYear()} IconsBase. All rights reserved.
           </p>
           <div className="flex flex-col md:flex-row items-center gap-4 text-xs text-[#F7F9FC]/40">
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
               <a href="#" className="hover:text-[#F5B800] transition-colors">Privacy Policy</a>
               <span>·</span>
               <a href="#" className="hover:text-[#F5B800] transition-colors">Terms of Service</a>

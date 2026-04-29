@@ -20,7 +20,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-[#0A1628] pt-20"
+      className="relative w-full overflow-hidden bg-[#0A1628] pt-32 pb-16 md:pt-40 md:pb-20 lg:min-h-[100dvh] lg:flex lg:flex-col lg:justify-center"
     >
       {/* AI Background Image */}
       <div 
@@ -50,16 +50,16 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-6 md:py-8">
         {/* Announcement Badge */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 bg-[#F5B800]/10 border border-[#F5B800]/30 rounded-full px-5 mb-8"
+          className="inline-flex items-center gap-2 bg-[#F5B800]/10 border border-[#F5B800]/30 rounded-full px-4 py-1.5 md:px-5 mb-6 md:mb-8"
         >
-          <Sparkles className="w-4 h-4 text-[#F5B800]" />
-          <span className="text-[#F5B800] text-sm font-semibold tracking-wide">
+          <Sparkles className="w-4 h-4 text-[#F5B800] flex-shrink-0" />
+          <span className="text-[#F5B800] text-xs md:text-sm font-semibold tracking-wide">
             India's First Hybrid AI + Digital Marketing Programme
           </span>
         </motion.div>
@@ -69,13 +69,13 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight tracking-tight mb-6"
+          className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight tracking-tight mb-4 md:mb-6"
         >
           Launch Your Career in{' '}
           <span className="gradient-text">AI Marketing</span>
           <br />
           <span className="text-white">with a </span>
-          <span className="relative inline-block">
+          <span className="relative inline-block mt-1 md:mt-0">
             <span className="gradient-text">Job Guarantee</span>
             <motion.span
               className="absolute bottom-1 left-0 h-1 bg-gradient-to-r from-[#F5B800] to-[#FFD700] rounded-full"
@@ -91,7 +91,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="text-[#F7F9FC]/70 text-lg md:text-xl max-w-3xl mx-auto mb-10 leading-relaxed"
+          className="text-[#F7F9FC]/70 text-base md:text-xl max-w-3xl mx-auto mb-8 md:mb-10 leading-relaxed px-2"
         >
           Learn from 20+ years agency experts. Get a paid internship, real agency experience,
           and a confirmed job offer — or your money back.
@@ -102,18 +102,18 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.3 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14"
+          className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-10 md:mb-14 w-full sm:w-auto"
         >
           <a
             id="demo"
             href="#about-program"
-            className="btn-primary flex items-center gap-2 text-base"
+            className="btn-primary flex items-center justify-center gap-2 text-sm md:text-base w-full sm:w-auto"
           >
             Book Free Demo Class <ArrowRight className="w-4 h-4" />
           </a>
           <a
             href="#about-program"
-            className="flex items-center gap-2.5 text-[#F7F9FC]/70 hover:text-white font-medium text-base transition-colors group"
+            className="flex items-center justify-center gap-2.5 text-[#F7F9FC]/70 hover:text-white font-medium text-sm md:text-base transition-colors group w-full sm:w-auto mt-2 sm:mt-0"
           >
             <div className="w-11 h-11 rounded-full border border-[#F5B800]/40 bg-[#F5B800]/10 flex items-center justify-center group-hover:bg-[#F5B800]/20 group-hover:border-[#F5B800]/60 transition-all">
               <Play className="w-4 h-4 text-[#F5B800] ml-0.5" fill="currentColor" />
