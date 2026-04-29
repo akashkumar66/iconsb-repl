@@ -1,0 +1,230 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy-blue: #0A1628;
+  --deep-navy: #162235;
+  --mustard-yellow: #F5B800;
+  --gold-accent: #FFD700;
+  --light-gray: #F7F9FC;
+  --white: #FFFFFF;
+  --text-dark: #1A2332;
+  --text-gray: #5A6B7D;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--light-gray);
+  overflow-x: hidden;
+  background: var(--navy-blue);
+}
+
+[id] {
+  scroll-margin-top: 130px;
+}
+
+/* ===================== UTILITY CLASSES ===================== */
+.gradient-text {
+  background: linear-gradient(135deg, var(--mustard-yellow) 0%, var(--gold-accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.btn-primary {
+  background: var(--mustard-yellow);
+  color: var(--navy-blue);
+  font-weight: 600;
+  padding: 0.875rem 2rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(245, 184, 0, 0.3);
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-primary:hover {
+  background: var(--gold-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(245, 184, 0, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--light-gray);
+  border: 2px solid rgba(245, 184, 0, 0.5);
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-secondary:hover {
+  border-color: var(--mustard-yellow);
+  color: var(--mustard-yellow);
+  transform: translateY(-2px);
+}
+
+/* ===================== ANIMATIONS ===================== */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes marqueeAnim {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes ping {
+  75%, 100% { transform: scale(2); opacity: 0; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-marquee-scroll { 
+  display: flex;
+  animation: marqueeAnim 25s linear infinite;
+  width: max-content;
+}
+
+/* ===================== CARD HOVER ===================== */
+.card-hover {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card-hover:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(10, 22, 40, 0.4);
+}
+
+/* ===================== FLIP CARD ===================== */
+.flip-card {
+  perspective: 1000px;
+  cursor: pointer;
+  min-height: 320px;
+  height: 100%;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.flip-card-front {
+  background: rgba(22, 34, 53, 0.8);
+  border: 1px solid rgba(245, 184, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.flip-card-back {
+  background: linear-gradient(135deg, #0A1628 0%, #162235 100%);
+  border: 1px solid rgba(245, 184, 0, 0.4);
+  color: var(--white);
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* ===================== TOOL BADGE ===================== */
+.tool-badge {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+  padding: 0.35rem 1rem;
+  font-size: 0.85rem;
+  margin: 0.25rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.tool-badge:hover {
+  background: var(--mustard-yellow);
+  color: var(--navy-blue);
+  border-color: var(--mustard-yellow);
+}
+
+/* ===================== SCROLLBAR ===================== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--navy-blue);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 184, 0, 0.4);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--mustard-yellow);
+}
+
+/* ===================== SECTION DIVIDER ===================== */
+.section-divider {
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+/* ===================== TIMELINE ===================== */
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -1px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--mustard-yellow), transparent);
+}
